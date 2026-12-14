@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Privacy Policy for the Mark Discord bot.">
+<title>Privacy Policy · Mark</title>
+<style>
+:root{color-scheme:dark;--bg:#0d111b;--panel:#151c2b;--line:#293449;--text:#edf2fb;--muted:#b5bfd0;--accent:#9bb4ff;--warn:#f5d28a}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font:16px/1.7 system-ui,-apple-system,Segoe UI,Roboto,sans-serif}main{max-width:900px;margin:0 auto;padding:32px 20px 70px}.top a,a{color:var(--accent)}.top{font-size:.9rem;margin-bottom:24px}.paper{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:clamp(22px,5vw,52px)}h1{font-size:clamp(2.2rem,6vw,3.4rem);line-height:1.1;margin:.2em 0}h2{margin-top:2em;font-size:1.25rem}p,li{color:var(--muted)}strong{color:var(--text)}.meta{font-size:.9rem;color:var(--muted)}.notice{border:1px solid #725b2f;background:#302719;padding:16px;border-radius:12px;color:var(--warn);margin:24px 0}.notice p{color:#f0dfba;margin:.4em 0 0}.placeholder{background:#40351f;color:#ffe3a0;padding:1px 5px;border-radius:4px}.foot{border-top:1px solid var(--line);margin-top:36px;padding-top:20px;font-size:.85rem}
+</style></head>
+<body><main><div class="top"><a href="../">← Mark legal information</a></div><article class="paper">
+<div class="meta">Effective date: 14 December 2026 · Last reviewed: 14 December 2026</div>
+<h1>Privacy Policy</h1>
+<p>This policy explains how the independently operated Mark Discord bot (“Mark”, “the bot”, “we”, “us”) handles information when people interact with it on Discord. It describes the Mark-2 code reviewed for this draft. The operator must complete the contact details below and update this policy whenever the bot's data practices change.</p>
+<div class="notice"><strong>Important privacy controls</strong><p>The current <code>/privacy</code> command only controls whether Mark may share selected saved facts about you with other users. Choosing <code>/privacy false</code> does not stop Mark from processing or storing your information, does not stop Gemini API processing, and does not delete existing data. The current code does not provide a complete self-service data deletion command.</p></div>
+<h2>1. Who operates Mark</h2>
+<p>Mark is operated by <span class="placeholder">[INSERT OPERATOR'S LEGAL OR PUBLIC NAME]</span>. Privacy and data requests: <span class="placeholder">[INSERT A MONITORED CONTACT EMAIL]</span>. Do not publish this page until both placeholders have been replaced with details that actually work.</p>
+<h2>2. Information Mark processes</h2>
+<p>Depending on how you use the bot, Mark may process:</p>
+<ul>
+<li><strong>Discord identifiers and profile details:</strong> your Discord user ID, current username, and timestamps such as first seen and last seen. The bot updates profile information when a member joins a server or changes their username.</li>
+<li><strong>Messages and interactions:</strong> message text when you mention Mark, reply to Mark, or use a command; relevant command and game interactions; and the bot's replies. Discord delivers message events to the bot so it can detect mentions, replies and administrative commands.</li>
+<li><strong>Conversation context:</strong> the bot keeps up to 14 recent conversation entries for each server context, and a separate context for each direct-message channel. A context is shared within the relevant server rather than being a private transcript for each server member.</li>
+<li><strong>Images and attachments:</strong> when you send an image with a message addressed to Mark, the bot can process up to two PNG, JPEG, WebP or GIF images per message, up to 5 MB each. Images are sent to the AI provider for analysis and are not written into the bot's saved chat history; the history records that an image was sent. Other attachment types are not opened, although the bot may pass the filename to the AI provider.</li>
+<li><strong>Link previews:</strong> titles and descriptions from up to two Discord-provided message embeds may be included in the information sent for a reply.</li>
+<li><strong>Saved facts and personalisation state:</strong> the bot may use an AI process to distil stable facts from conversations. It can keep up to 60 fact entries for a user. It also stores usernames, friendship scores, usage/game statistics, and global or per-user mood state.</li>
+<li><strong>Technical data:</strong> diagnostic logs can include usernames, Discord IDs, command activity, model status and error details.</li>
+</ul>
+<h2>3. How Mark uses this information</h2>
+<ul>
+<li>To respond to messages, mentions, replies and commands.</li>
+<li>To maintain limited conversation context so replies can refer to recent interactions.</li>
+<li>To operate games, statistics, leaderboards, friendship features and mood/personality features.</li>
+<li>To create and use saved facts that help personalise later replies.</li>
+<li>To analyse images that users deliberately attach to messages addressed to Mark.</li>
+<li>To operate requested web, news, weather and time lookups, and to diagnose errors and keep the bot working.</li>
+</ul>
+<h2>4. Memory, retention and deletion</h2>
+<p>The reviewed version stores persistent data in JSON and text files on the operator-controlled host where Mark runs. In the current planned installation, this is the operator's Raspberry Pi/CasaOS server. The operator and anyone they authorise to administer that server may be able to access these files and runtime logs.</p>
+<ul>
+<li>The saved conversation context is limited by the code to the latest 14 entries per server or direct-message context.</li>
+<li>Some messages and replies longer than 15 characters are temporarily held in application memory for a memory-distillation task. The task runs approximately hourly and attempts to derive stable facts after enough user messages have accumulated. Successfully processed entries are removed from this in-memory buffer.</li>
+<li>Saved facts are limited to 60 entries per user, but the code does not set an automatic expiry for those facts.</li>
+<li>Usernames, first/last-seen information, usage statistics and friendship scores do not have a scheduled expiry in the reviewed code.</li>
+<li>Per-user mood entries are temporary and normally expire after approximately 45 minutes.</li>
+</ul>
+<p>There is no complete self-service data export or deletion feature in the reviewed version. To request access to or deletion of information associated with your Discord account, contact <span class="placeholder">[INSERT A MONITORED CONTACT EMAIL]</span> and identify the Discord account concerned. The operator may ask for reasonable proof that you control the account. Requests must be handled across the relevant active data files; deleting only the saved conversation history may leave profile, statistics, friendship, mood or fact records behind. If backups exist, copies may remain in backups until those backups are securely overwritten or deleted. The operator should document and complete requests promptly, subject to applicable law.</p>
+<h2>5. The <code>/privacy</code> command</h2>
+<p>The command lets you choose whether Mark may mention selected small facts about you to other people when they ask about you. Setting it to <code>false</code> places your Discord ID on an opt-out list used for cross-user fact sharing. It does not stop collection, AI processing, memory creation, storage or retention, and it does not delete information already stored. This distinction is important: the command is a sharing preference, not a full privacy opt-out.</p>
+<h2>6. Service providers and external services</h2>
+<p>Mark relies on third-party services to work. Information may be sent to or retrieved from the following providers when the relevant feature is used:</p>
+<ul>
+<li><strong>Discord:</strong> Discord provides the platform, user identity information, message events, commands, interactions and attachments needed to run the bot. Discord's own terms and privacy policy also apply to your use of Discord.</li>
+<li><strong>Google Gemini API:</strong> message text, relevant recent conversation context, selected saved facts, system instructions and supported images may be sent to Google's Gemini API to generate replies or distil memory. Google's treatment of prompts and responses depends on whether the API project is using unpaid or paid services. Under Google's current Gemini API Additional Terms, unpaid-service content and generated responses may be used to improve Google products and machine-learning technologies and may be reviewed by people; Google says not to submit sensitive, confidential or personal information to unpaid services. For paid services, Google says prompts and responses are not used to improve its products, but may be logged for a limited period for safety, security and legal purposes. The operator must check the actual billing status and current terms for the API key in use.</li>
+<li><strong>Web and news search:</strong> the bot uses the <code>ddgs</code> search library for requested web and news searches. Search query text is sent to the search service used by that library. The bot may also request publicly available pages from their websites to retrieve relevant page text.</li>
+<li><strong>Weather:</strong> weather requests may be sent to <code>wttr.in</code>, with <code>Open-Meteo</code> geocoding and forecast services as a fallback. The location included in the weather request is sent to the relevant service.</li>
+<li><strong>Time:</strong> time lookups may contact <code>WorldTimeAPI</code> or <code>TimeAPI.io</code> with a requested time-zone identifier. If those services fail, the bot can use its own system time-zone database.</li>
+</ul>
+<p>These providers process information under their own terms and privacy notices. Mark's operator does not control their independent systems or retention practices. Google Gemini API terms: <a href="https://ai.google.dev/gemini-api/terms">ai.google.dev/gemini-api/terms</a>.</p>
+<h2>7. Sharing information with other users</h2>
+<p>Mark may provide a limited selection of stored facts about one user to another user in the same server when asked about that person, unless the person has enabled the <code>/privacy false</code> preference. The code is designed to avoid sharing facts that appear to concern addresses, schools, age, health or contact details, but automated filtering is not perfect. Do not treat this as a guarantee that every sensitive detail will be detected or protected. Information shared in a Discord server may also be visible to people who can access that server or channel.</p>
+<h2>8. Security</h2>
+<p>The bot stores persistent data on the host that runs it and uses local configuration files for service credentials. The operator should restrict host, file, backup and log access; keep credentials out of public repositories; and promptly rotate exposed credentials. No internet-connected service or storage method can be guaranteed completely secure.</p>
+<h2>9. Children's privacy and age restrictions</h2>
+<p>The current Mark build uses Google's Gemini API. Google's Gemini API Additional Terms, effective 23 March 2026, state that API users must be at least 18 and that the API must not be used as part of an application directed to or likely to be accessed by individuals under 18. Mark's reviewed code does not implement reliable age verification. The operator must resolve this provider restriction and implement appropriate access controls or select a provider whose terms fit the intended audience before making Mark publicly available. Do not submit sensitive or confidential information to Mark.</p>
+<h2>10. Changes to this policy</h2>
+<p>This policy may be updated when Mark's functionality, data practices, providers or legal requirements change. The latest version will be published at this URL with a revised effective date. Material changes should also be communicated to users in an appropriate way.</p>
+<h2>11. Contact</h2>
+<p>Privacy requests and questions: <span class="placeholder">[INSERT A MONITORED CONTACT EMAIL]</span><br>Operator: <span class="placeholder">[INSERT OPERATOR'S LEGAL OR PUBLIC NAME]</span></p>
+<div class="foot"><a href="../">Legal home</a> · <a href="../terms/">Terms of Service</a><p>Mark is an independent third-party application and is not affiliated with, endorsed by or sponsored by Discord or Google.</p></div>
+</article></main></body></html>
